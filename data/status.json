@@ -1,45 +1,45 @@
 {
  "onchain": {
   "source": "Coin Metrics 社群版 API",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
-  "latest": "2026-12-31"
+  "updated": "2027-01-02T07:45+00:00",
+  "latest": "2027-01-01"
  },
  "lth": {
   "source": "BGeometrics hodl-waves-supply（≥6 個月幣齡）",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
-  "latest": "2026-12-31"
+  "updated": "2027-01-02T07:45+00:00",
+  "latest": "2027-01-01"
  },
  "bgeometrics": {
   "source": "BGeometrics 免費 API（延遲 7 天）",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
-  "latest": "2026-12-25"
+  "updated": "2027-01-02T07:45+00:00",
+  "latest": "2026-12-26"
  },
  "etf": {
   "source": "Farside Investors／DefiLlama",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
+  "updated": "2027-01-02T07:45+00:00",
   "latest": "2026-12-31"
  },
  "dat": {
   "source": "DefiLlama Digital Asset Treasuries",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
+  "updated": "2027-01-02T07:45+00:00",
   "latest": "2026-12-28"
  },
  "macro": {
   "source": "NY Fed／US Treasury／DBnomics／Yahoo",
-  "checked": "2027-01-01T08:22+00:00",
+  "checked": "2027-01-02T07:45+00:00",
   "ok": true,
-  "updated": "2027-01-01T08:22+00:00",
+  "updated": "2027-01-02T07:45+00:00",
   "latest": "real10✗"
  },
- "_run": "2027-01-01T08:22+00:00"
+ "_run": "2027-01-02T07:45+00:00"
 }
